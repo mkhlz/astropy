@@ -1,0 +1,3 @@
+Fix ``scott_bin_width`` returning ``inf`` or ``0.0``, and ``histogram`` with
+``bins="scott"`` dropping all points or raising an error, for data of very
+large or small magnitude.
